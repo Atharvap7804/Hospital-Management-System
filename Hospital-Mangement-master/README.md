@@ -25,7 +25,7 @@ For the database structure, you can refer to the **Hospital-SQL** repository, wh
 
 ### How to Run the Project
 1. Clone the repository:  
-   `git clone https://github.com/xreedev/Hospital-Management.git`
+   `https://github.com/Atharvap7804/Hospital-Management-System.git`
 2. Install dependencies and configure your MySQL database.
 3. Import the SQL scripts from the **Hospital-SQL** repository to set up the database.
 4. Run the Spring Boot application:  
